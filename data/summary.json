@@ -1,0 +1,121 @@
+{
+  "day": "2026-12-22",
+  "previous_state": "2026-12-22",
+  "input_hash": "5e3c2053c8dce5cbd6a1a64cdce14e0fbba3c7216bdd69997dad4dcc0b1d66c9",
+  "coverage": 5575,
+  "prev_checked": 5575,
+  "valid_pair": 5574,
+  "up": 1080,
+  "equal_weight": -0.015988179436720856,
+  "review": [
+    {
+      "code": "603324.SH",
+      "rank": 1,
+      "fresh": true,
+      "valid": true,
+      "gain": -0.05920519059205187,
+      "upper_half": false,
+      "confirmed": false,
+      "name": "盛剑科技",
+      "close": 23.2,
+      "open": 24.69,
+      "high": 24.7,
+      "low": 22.84,
+      "amount": 242006032.0
+    },
+    {
+      "code": "300561.SZ",
+      "rank": 2,
+      "fresh": true,
+      "valid": true,
+      "gain": -0.033774834437086065,
+      "upper_half": false,
+      "confirmed": false,
+      "name": "汇金科技",
+      "close": 14.59,
+      "open": 15.08,
+      "high": 15.13,
+      "low": 14.54,
+      "amount": 195350448.0
+    }
+  ],
+  "confirmed": null,
+  "name": null,
+  "mult": null,
+  "account_decision": "no_signal",
+  "await_next_close": {
+    "date": "2026-12-22",
+    "base_pool": 1055,
+    "eligible": 23,
+    "names": [
+      {
+        "code": "002584.SZ",
+        "rank": 1,
+        "score": 0.9924170616113743,
+        "r20": -0.11832946635730857,
+        "r5": -0.003931847968545288,
+        "volume": 0.35636641044261197,
+        "position": 0.05555555555555564,
+        "amp": 0.35880049291540006,
+        "prior4": [],
+        "fresh": true,
+        "name": "西陇科学",
+        "close": 7.6,
+        "open": 7.8,
+        "high": 7.85,
+        "low": 7.55,
+        "amount": 277786688.0
+      },
+      {
+        "code": "300561.SZ",
+        "rank": 2,
+        "score": 0.9869668246445498,
+        "r20": -0.15174418604651163,
+        "r5": -0.026684456304202908,
+        "volume": 0.4013150271513048,
+        "position": 0.018552875695732576,
+        "amp": 0.47629561085136235,
+        "prior4": [
+          "2026-12-21"
+        ],
+        "fresh": false,
+        "name": "汇金科技",
+        "close": 14.59,
+        "open": 15.08,
+        "high": 15.13,
+        "low": 14.54,
+        "amount": 195350448.0
+      }
+    ]
+  },
+  "holdings": [
+    {
+      "code": "603928.SH",
+      "name": "兴业股份",
+      "entry": "2026-12-22",
+      "price": 11.11,
+      "shares": 23600,
+      "age": 1,
+      "close": 10.88,
+      "mark": 10.88,
+      "pl": -5690.195999999967,
+      "trigger": null,
+      "stop_ref": 10.554499999999997,
+      "next_action": "hold"
+    }
+  ],
+  "assets": 1335133.1982400613,
+  "cash": 1078365.1982400613,
+  "model": {
+    "day": "2026-12-22",
+    "generation": 0,
+    "batch": 8,
+    "n": 0,
+    "since": "2026-12-15",
+    "w5": 0.5,
+    "w10": 0.5,
+    "r5": 0,
+    "r10": 0
+  },
+  "reconstructed_to": "2026-12-22"
+}
