@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游隼·动量 M2.0 · 热行业×龙头 · 日内动量</title><style>*{box-sizing:border-box}body{margin:0;padding:14px 10px 34px;background:#eef3f4;font:15px/1.55 -apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#152e3c;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}main{max-width:900px;margin:auto;width:100%}
+header{background:linear-gradient(135deg,#0e2d3a,#124a53);color:#fff;border-radius:16px;padding:17px 18px;margin-bottom:11px}header .top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:#b9e4df}header h1{margin:6px 0 3px;font-size:23px}header p{margin:3px 0;color:#cfe0e3;font-size:13px}header b{color:#fff}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;white-space:nowrap}.b-ok{background:#1d6b57;color:#e8fff7}.b-wait{background:#8a5a1b;color:#fff5e4}
+section.block,div.card{background:#fff;border:1px solid #d9e4e6;border-radius:14px;padding:14px 15px;margin-bottom:11px}
+.blockhead{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 8px;flex-wrap:wrap}.blockhead h2{font-size:17px;margin:0}.blockhead small{color:#5f7683;font-size:12px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.kpis div{background:#f5f9f9;border-radius:10px;padding:8px 9px}.kpis small{display:block;color:#5d7482;font-size:11.5px}.kpis b{font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:#f0f6f6;border:1px solid #d9e6e6;border-radius:999px;padding:3px 10px;font-size:12.5px;color:#234452}.chip b{font-weight:700}
+.pos{color:#b23a2f}.neg{color:#0a7a5e}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:5px}th{text-align:left;color:#5a7281;font-weight:600;font-size:12px;padding:5px 4px;border-bottom:1px solid #d9e6e8;white-space:nowrap}td{padding:6px 4px;border-bottom:1px solid #e7eeee;vertical-align:top}tr:last-child td{border-bottom:none}td small,small{color:#6d828f;font-size:11.5px}
+.hold h3{margin:0;font-size:18px}.hold .row1{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}.hold .px{font-size:18px;font-weight:700}
+.hgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:7px 0}.hgrid div{background:#f6f9fa;border-radius:8px;padding:5px 7px}.hgrid small{display:block;color:#5d7482;font-size:11px}.hgrid b{font-size:15px}
+.note{font-size:12.8px;color:#536a77}.note p{margin:5px 0}.note li{margin:4px 0}.warn{background:#fff4e9;border-radius:9px;padding:8px 10px;margin:8px 0 0;font-size:13px;color:#80461b}.thr{background:#f1f8f6;border-radius:9px;padding:8px 10px;margin:8px 0 0;font-size:13px;color:#20483f}
+details{margin-top:7px}summary{cursor:pointer;color:#0a5c56;font-weight:700;font-size:13px}
+footer{font-size:12px;color:#4a6270;padding:2px 5px 0;line-height:1.7}
+.watchbar{display:block;background:#fff7e8;border:1px solid #f1d7a8;border-radius:14px;padding:11px 15px;margin-bottom:11px;text-decoration:none;color:#5c410f}
+.watchbar .wlabel{font-size:12px;color:#9a6a1a;letter-spacing:.4px;font-weight:700}
+.watchbar .wname{font-size:20px;font-weight:800;color:#5a3c08;margin:3px 0}
+.watchbar .wname span{font-size:13px;font-weight:600;color:#8a6a2a;margin-left:4px}
+.watchbar .wtag{display:inline-block;background:#fbe6bd;border-radius:999px;padding:2px 8px;font-size:11.5px;font-weight:700;color:#7b4c05;margin-left:6px;vertical-align:middle}
+.watchbar .wmeta{font-size:12.5px;line-height:1.6;color:#6f5a2d}
+html{scroll-behavior:smooth}
+.desk-only{display:block}.mob-only{display:none}
+.mrev{border:1px solid #e2ebec;border-radius:10px;padding:8px 10px;margin-top:7px;background:#fbfdfd}
+.mrev .m1{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}.mrev .m1 b{font-size:15px}.mrev .m2{font-size:12.5px;color:#5b7280;line-height:1.6;margin-top:2px}
+.mtrade{border-bottom:1px solid #e7eeee;padding:8px 1px}.mtrade:last-child{border-bottom:none}
+.mtrade .t1{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}.mtrade .t1 b{font-size:15px}.mtrade .t2{font-size:12px;color:#5b7280;margin-top:2px;line-height:1.5}
+details.notes>summary{font-size:17px;color:#123b4d;font-weight:700;padding:2px 0;cursor:pointer}details.notes>summary small{font-weight:400;color:#5f7683;font-size:12px;margin-left:6px}
+@media(max-width:640px){header h1{font-size:21px}.kpis{grid-template-columns:repeat(2,1fr)}.hgrid{grid-template-columns:repeat(2,1fr)}body{padding:10px 8px 28px}.block,div.card{padding:12px}}
+@media print{body{background:#fff}header{print-color-adjust:exact}.block,div.card{break-inside:avoid}}
+@media(max-width:640px){body{padding:calc(10px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) calc(26px + env(safe-area-inset-bottom)) calc(8px + env(safe-area-inset-left))}.desk-only{display:none!important}.mob-only{display:block!important}.block,div.card{padding:12px 12px}.kpis{gap:6px}.kpis b{font-size:16px}.chip{font-size:12px;padding:3px 9px}th,td{font-size:12px}}
+</style></head><body><main>
+<header><div class="top"><span>游隼·动量 M2.0　/　热行业 × 龙头 · 日内动量　/　2026-12-25</span><span class="badge b-wait">样本内回测 · 未经前瞻验证</span></div>
+<h1>最热行业 · 最热龙头 · 隔日开盘买 · 当日收盘卖</h1>
+<p>行业 r20 均值前 20% → 每行业 r20 最高的龙头 → 按当日涨幅取前 3 → T+1 开盘买、当日收盘卖（0.1%×2）</p>
+<p style="margin-top:6px"><a href="https://ericsunyi.github.io/falcon522-track/" style="color:#ffe2a8;font-size:13px;font-weight:700;text-decoration:none">← 回 5.22 主页</a>　·　<a href="https://ericsunyi.github.io/falcon522-track/v31/" style="color:#ffe2a8;font-size:13px;font-weight:700;text-decoration:none">V3.1 打野线</a>　·　<a href="https://ericsunyi.github.io/falcon522-track/overview/" style="color:#ffe2a8;font-size:13px;font-weight:700;text-decoration:none">总览</a></p>
+</header>
+
+<a class="watchbar" href="#today"><div class="wlabel">今日名单 · 12-25（12-24 收盘算出 · 3 席）</div><div class="wname">浙海德曼 · 北特科技 · 华翔股份<span>（688577 / 603009 / 603112）</span></div><div class="wmeta">按 M2.0 规则：这三个是 12-24 收盘的热行业龙头里「当日涨幅」最高的 3 只 → 12-25 开盘买、当日收盘卖（样本内回测口径，非投资建议）</div></a>
+
+<section class="block"><div class="blockhead"><h2>三年回测（2024-01-17 ~ 2026-12-18 · 707 个交易日）</h2><small>100 万起步 · 每日全仓等权 3 席 · 0.1%×2 · 100 股整手</small></div>
+<div class="kpis"><div><small>总收益</small><b>+5,500%</b></div><div><small>最大回撤</small><b class="neg">−32.8%</b></div><div><small>Calmar</small><b>9.76</b></div><div><small>笔数 / 天数</small><b>2,031 / 707</b></div></div>
+<div class="kpis" style="margin-top:8px"><div><small>2024</small><b>+94%</b></div><div><small>2025</small><b>+278%</b></div><div><small>2026</small><b>+626%</b></div><div><small>胜率 / 均笔</small><b>53.3% / +0.87%</b></div></div>
+<div class="warn">⚠️ 口径：<b>当日收盘价一定卖得掉（含跌停）</b>。若按「跌停顺延次日开盘卖」，这条线全崩（k=3：+375%/−71.2%/1.04）——实盘需分时/盘口验证「见势不好」来得及跑。3 年样本内、无 OOS、60 组扫描选出。</div>
+</section>
+
+<section class="block" id="today"><div class="blockhead"><h2>今日名单（12-25 · 由 12-24 收盘数据算出）</h2><small>热行业 = SW二级行业成员平均 r20 前 20%（≥5 只）</small></div>
+<div class='mrev'><div class='m1'><b>浙海德曼 <span style='font-weight:500;font-size:12.5px;color:#5a7281'>688577.SH</span></b><b class='pos'>+11.7%</b></div><div class='m2'>行业 通用设备｜20日涨幅 <b>104%</b>｜成交额 4.4 亿｜当日涨幅 <b>11.7%</b></div></div><div class='mrev'><div class='m1'><b>北特科技 <span style='font-weight:500;font-size:12.5px;color:#5a7281'>603009.SH</span></b><b class='pos'>+10.0%</b></div><div class='m2'>行业 汽车零部件｜20日涨幅 <b>93%</b>｜成交额 12.2 亿｜当日涨幅 <b>10.0%</b></div></div><div class='mrev'><div class='m1'><b>华翔股份 <span style='font-weight:500;font-size:12.5px;color:#5a7281'>603112.SH</span></b><b class='pos'>+10.0%</b></div><div class='m2'>行业 家电零部件Ⅱ｜20日涨幅 <b>83%</b>｜成交额 9.3 亿｜当日涨幅 <b>10.0%</b></div></div>
+<div class="note" style="margin-top:7px"><p>买法：12-25 开盘价买入（<b>开盘涨停不买</b>）→ <b>12-25 收盘卖</b>。每只 1/3 仓位（等权、全仓）。0.1% 买 + 0.1% 卖。</p></div>
+</section>
+
+<section class="block"><div class="blockhead"><h2>规则（5 步）</h2></div>
+<div class="note" style="font-size:14px;line-height:1.9">
+<p><b>① 池子</b>：沪深（剔除北交所），当日成交额 ≥1.5 亿、收盘 ≥5 元、上市 ≥60 日 —— 与 4.8 基础池同门槛，但<b>没有</b>「|涨跌|&lt;5%、5日&lt;10%、20日&lt;20%」的涨幅上限（动量线就是要强势股）。</p>
+<p><b>② 热行业</b>：SW 二级行业（point-in-time 用 industry.csv 的 start 日期）；每日算行业成员平均 <b>r20</b>（20 日涨幅）→ 排名前 <b>20%</b>（且行业≥5只）→ ~14 个「热行业」。</p>
+<p><b>③ 龙头</b>：每个热行业里 <b>r20 最高</b>的那只 = 该行业龙头。</p>
+<p><b>④ 选 3 只</b>：在这些龙头里按 <b>当日涨幅 r1</b> 降序 → 取前 3。</p>
+<p><b>⑤ 交易</b>：T+1 开盘买入（涨停开盘不买）→ <b>当日收盘卖出</b>。3 席等权（各 1/3 权益），0.1%×2。</p>
+</div></section>
+
+<section class="block"><div class="blockhead"><h2>最近 15 笔交易（回测）</h2><small>完整 2,031 笔见 M2.0_交易明细.csv</small></div>
+<table><thead><tr><th>日期（买→卖同一天）</th><th>股票</th><th>r20</th><th>r1</th><th>当日收益</th></tr></thead><tbody><tr><td>2026-12-18</td><td>新疆火炬 <span style='color:#5a7281;font-size:11.5px'>603080.SH</span></td><td>80%</td><td>+8.5%</td><td class='pos'>+1.1%</td></tr><tr><td>2026-12-18</td><td>田中精机 <span style='color:#5a7281;font-size:11.5px'>300461.SZ</span></td><td>48%</td><td>+12.1%</td><td class='neg'>-3.8%</td></tr><tr><td>2026-12-18</td><td>同星科技 <span style='color:#5a7281;font-size:11.5px'>301252.SZ</span></td><td>104%</td><td>+14.7%</td><td class='neg'>-7.3%</td></tr><tr><td>2026-12-17</td><td>杰普特 <span style='color:#5a7281;font-size:11.5px'>688025.SH</span></td><td>39%</td><td>+8.1%</td><td class='pos'>+1.9%</td></tr><tr><td>2026-12-17</td><td>三未信安 <span style='color:#5a7281;font-size:11.5px'>688489.SH</span></td><td>98%</td><td>+9.1%</td><td class='pos'>+6.3%</td></tr><tr><td>2026-12-17</td><td>铁流股份 <span style='color:#5a7281;font-size:11.5px'>603926.SH</span></td><td>69%</td><td>+10.0%</td><td class='neg'>-2.1%</td></tr><tr><td>2026-12-16</td><td>同星科技 <span style='color:#5a7281;font-size:11.5px'>301252.SZ</span></td><td>51%</td><td>+3.7%</td><td class='pos'>+8.3%</td></tr><tr><td>2026-12-16</td><td>快克智能 <span style='color:#5a7281;font-size:11.5px'>603203.SH</span></td><td>33%</td><td>+10.0%</td><td class='pos'>+2.6%</td></tr><tr><td>2026-12-16</td><td>华新精科 <span style='color:#5a7281;font-size:11.5px'>603370.SH</span></td><td>57%</td><td>+10.0%</td><td class='pos'>+6.2%</td></tr><tr><td>2026-12-15</td><td>天创股份 <span style='color:#5a7281;font-size:11.5px'>603608.SH</span></td><td>44%</td><td>+9.6%</td><td class='pos'>+5.1%</td></tr><tr><td>2026-12-15</td><td>西安饮食 <span style='color:#5a7281;font-size:11.5px'>000721.SZ</span></td><td>69%</td><td>+10.0%</td><td class='neg'>-5.9%</td></tr><tr><td>2026-12-15</td><td>康力源 <span style='color:#5a7281;font-size:11.5px'>301287.SZ</span></td><td>55%</td><td>+20.0%</td><td class='neg'>-2.8%</td></tr><tr><td>2026-12-14</td><td>长虹美菱 <span style='color:#5a7281;font-size:11.5px'>000521.SZ</span></td><td>79%</td><td>+10.1%</td><td class='neg'>-4.7%</td></tr><tr><td>2026-12-14</td><td>北鼎股份 <span style='color:#5a7281;font-size:11.5px'>300824.SZ</span></td><td>41%</td><td>+10.7%</td><td class='neg'>-2.3%</td></tr><tr><td>2026-12-14</td><td>康力源 <span style='color:#5a7281;font-size:11.5px'>301287.SZ</span></td><td>27%</td><td>+20.0%</td><td class='pos'>+4.6%</td></tr></tbody></table></section>
+
+<section class="block"><div class="blockhead"><h2>这套东西怎么来的 / 要注意什么</h2></div>
+<div class="note">
+<p>· 起点：你说「机器人端侧这一个多月这么强为啥没选出来」→ 4.8/V3.2 的池子有涨幅上限（|涨跌|&lt;5%、5日&lt;10%、20日&lt;20%），天生不追强势。于是另起这条<b>板块动量 × 龙头</b>线。</p>
+<p>· 事件级先验：热行业龙头次日（T+1 开盘→当日收盘）D1 均值 +0.57%、当日同池超额 +0.41%，三年一致（2024 +0.35 / 2025 +0.30 / 2026 +0.56pp）→ 才进的账户级。</p>
+<p>· 参数：扫了 60 组（topq 0.80–0.97 × 排序 r20/r1/成交额 × k 1/2/3/5）。本页是最佳 <b>k=3 · r1 · topq 0.80</b>（Calmar 9.76）。同家族 k=5·r20·0.9 → +4,271%/−31.9/8.93；k=3·r20·0.9 → +7,203%/−41.4/8.73；k=1·r20·0.9 → +10,133%/−61.6/6.83。</p>
+<p>· <b>最大风险</b>：全部建立在「收盘价能卖（含跌停）」的假设上；按跌停顺延次日开盘，k=3 只剩 +375%/−71.2/1.04。另：3 年样本内、无 OOS、60 组是扫出来的（多重检验）、幸存者偏差、无 ST 过滤、每日全仓 rebalance 的容量/冲击未计。</p>
+<p>· 12-25 的名单是按 12-24 收盘算的（用 THS 10 日行情 + ext 历史拼的 r20/r1，未复权，可能有小误差）；<b>只是纸面观察，不是投资建议</b>。</p>
+</div></section>
+<footer>数据：data/ext_full_hist.npz（2022-09-01~2026-12-18） + data/ths10y/ths_daily_k_10d_latest.parquet（12-11~12-24） · 生成 2026-12-25 · 历史回测研究，不构成投资建议</footer>
+</main></body></html>
