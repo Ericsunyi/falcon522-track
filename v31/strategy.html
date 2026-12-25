@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游隼·V3.1（打野线）· 策略说明</title><style>*{box-sizing:border-box}body{margin:0;padding:14px 10px 34px;background:#eef3f4;font:15px/1.55 -apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#152e3c;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}main{max-width:900px;margin:auto;width:100%}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游隼·V3.2（打野线）· 策略说明</title><style>*{box-sizing:border-box}body{margin:0;padding:14px 10px 34px;background:#eef3f4;font:15px/1.55 -apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#152e3c;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}main{max-width:900px;margin:auto;width:100%}
 header{background:linear-gradient(135deg,#0e2d3a,#124a53);color:#fff;border-radius:16px;padding:17px 18px;margin-bottom:11px}header .top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:#b9e4df}header h1{margin:6px 0 3px;font-size:23px}header p{margin:3px 0;color:#cfe0e3;font-size:13px}header b{color:#fff}
 .badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;white-space:nowrap}.b-ok{background:#1d6b57;color:#e8fff7}.b-wait{background:#8a5a1b;color:#fff5e4}
 section.block,div.card{background:#fff;border:1px solid #d9e4e6;border-radius:14px;padding:14px 15px;margin-bottom:11px}
@@ -29,9 +29,9 @@ details.notes>summary{font-size:17px;color:#123b4d;font-weight:700;padding:2px 0
 @media print{body{background:#fff}header{print-color-adjust:exact}.block,div.card{break-inside:avoid}}
 @media(max-width:640px){body{padding:calc(10px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) calc(26px + env(safe-area-inset-bottom)) calc(8px + env(safe-area-inset-left))}.desk-only{display:none!important}.mob-only{display:block!important}.block,div.card{padding:12px 12px}.kpis{gap:6px}.kpis b{font-size:16px}.chip{font-size:12px;padding:3px 9px}th,td{font-size:12px}}
 </style></head><body><main>
-<header><div class="top"><span>游隼·V3.1（打野线）　/　策略说明　/　2026-12-25</span><span class="badge b-wait">候选 · 未过验收</span></div>
-<h1>四步选股 · 低开才买 · D1 强的多拿一天</h1>
-<p>4.8 初排前十 → t2==0 → flow 第1名 → T+1 开盘 gap≤−1% → 深 43.5% / 浅 14.5% → D1 强→D4，弱→D3 → 0.1%×2</p>
+<header><div class="top"><span>游隼·V3.2（打野线）　/　策略说明　/　2026-12-25</span><span class="badge b-wait">候选 · 未过验收</span></div>
+<h1>四步选股 · 低开才买 · D1 强的多拿一天 · 再强再加 5%</h1>
+<p>4.8 初排前十 → t2==0 → flow 第1名 → T+1 开盘 gap≤−1% → 深 43.5% / 浅 14.5% → D1 强→D4（再 D2 开盘加 5%），弱→D3 → 0.1%×2</p>
 <p style="margin-top:6px"><a href="https://ericsunyi.github.io/falcon522-track/v31/" style="color:#ffe2a8;font-size:13px;font-weight:700;text-decoration:none">← 回每日作战页</a>　·　<a href="https://ericsunyi.github.io/falcon522-track/overview/" style="color:#ffe2a8;font-size:13px;font-weight:700;text-decoration:none">体系总览</a></p></header>
 
 <a class="watchbar" href="#steps"><div class="wlabel">一句话</div><div class="wname" style="font-size:18px;line-height:1.5">4.8 初排前十 → 只要 t2==0 → 取 flow 第 1 名 → 次日低开 ≥1% 才买 → 深 43.5% / 浅 14.5% → D1 收盘强持到 D4，否则 D3，收盘卖</div><div class="wmeta">规则从 2024-01-17 ~ 2026-12-18（3 年）的完整账户回放里调出来；今天（12-25）无信号 → 空仓。</div></a>
@@ -65,7 +65,14 @@ details.notes>summary{font-size:17px;color:#123b4d;font-weight:700;padding:2px 0
 <p>13. <b>无止损、无止盈</b>；收盘价成交。</p>
 </div></section>
 
-<section class="block"><div class="blockhead"><h2>⑤ 费用</h2></div>
+<section class="block"><div class="blockhead"><h2>⑤ 加仓 —— V3.2 的唯一新条件</h2><small>D1 强才加，涨停不加</small></div>
+<div class="note" style="font-size:14px;line-height:1.9">
+<p>14. <b>D1 收盘 ≥ 入场价（强）</b> → 在 <b>D2 开盘</b> 按「<b>D1 收盘时的权益 × 5%</b>」加仓，按 D2 开盘价买。</p>
+<p>15. <b>D2 开盘即涨停 → 不加仓</b>（2025-04-03 美农生物 +20% 涨停开、2025-06-11 华阳新材 +10% 涨停开 → 跳过）。</p>
+<p>16. 加仓与原始仓位合并，持到同一卖出日（D4 / D3 收盘）。加仓 61 笔（强组），涨停跳过 2 笔；现金上限内。</p>
+</div></section>
+
+<section class="block"><div class="blockhead"><h2>⑥ 费用</h2></div>
 <div class="note" style="font-size:14px"><p>双边 <b>0.1%×2</b>（买 0.1% + 卖 0.1%）。</p></div></section>
 
 <section class="block"><div class="blockhead"><h2>参数表</h2></div>
@@ -77,6 +84,7 @@ details.notes>summary{font-size:17px;color:#123b4d;font-weight:700;padding:2px 0
 <tr><td>入场</td><td><b>T+1 开盘 gap ≤ −1%</b>（9:25 可知）</td></tr>
 <tr><td>仓位</td><td>gap ≤ −2% → <b>43.5%</b>；−2% &lt; gap ≤ −1% → <b>14.5%</b></td></tr>
 <tr><td>持有</td><td><b>D1 收盘 ≥ 入场价 → D4；否则 D3（收盘卖）</b></td></tr>
+<tr><td>加仓</td><td><b>D1 强 → D2 开盘加 5% 权益</b>（D2 开盘涨停不加）</td></tr>
 <tr><td>费用</td><td>0.1%×2</td></tr>
 <tr><td>止损 / 止盈</td><td>无</td></tr>
 <tr><td>席位</td><td>1</td></tr>
@@ -88,6 +96,7 @@ details.notes>summary{font-size:17px;color:#123b4d;font-weight:700;padding:2px 0
 <div class="mrev"><div class="m1"><b>入场</b><span>T+1 开盘 gap ≤ −1%</span></div></div>
 <div class="mrev"><div class="m1"><b>仓位</b><span>深 43.5% / 浅 14.5%</span></div></div>
 <div class="mrev"><div class="m1"><b>持有</b><span>D1 强→D4，弱→D3</span></div></div>
+<div class="mrev"><div class="m1"><b>加仓</b><span>D1 强 → D2 开盘加 5%（涨停不加）</span></div></div>
 <div class="mrev"><div class="m1"><b>费用</b><span>0.1%×2</span></div></div>
 <div class="mrev"><div class="m1"><b>止损/止盈</b><span>无</span></div></div></div></section>
 
@@ -107,28 +116,32 @@ D1（12-23）收 98.98 <b>&lt; 99.57 → 弱 → 持到 D3（12-25 收盘）</b>
 <div class="desk-only"><table><thead><tr><th>版本</th><th>总收益</th><th>MDD</th><th>Calmar</th><th>笔数</th><th>2024</th><th>2025</th><th>2026</th></tr></thead><tbody>
 <tr><td>V2.1（hold2）</td><td>+104.1%</td><td>−18.4%</td><td>1.57</td><td>170</td><td>−3.7%</td><td>+55.7%</td><td>+36.1%</td></tr>
 <tr><td>V3.0（hold3）</td><td>+172.6%</td><td>−14.8%</td><td>2.90</td><td>138</td><td>+15.1%</td><td>+84.8%</td><td>+28.1%</td></tr>
-<tr><td><b>V3.1（D1强→D4）</b></td><td><b class="pos">+192.5%</b></td><td><b class="neg">−12.4%</b></td><td><b>3.77</b></td><td>123</td><td>+9.7%</td><td>+107.2%</td><td>+28.7%</td></tr>
+<tr><td>V3.1（D1强→D4）</td><td>+192.5%</td><td>−12.4%</td><td>3.77</td><td>123</td><td>+9.7%</td><td>+107.2%</td><td>+28.7%</td></tr>
+<tr><td><b>V3.2（+ D1强加仓5%）</b></td><td><b class="pos">+206.1%</b></td><td><b class="neg">−12.8%</b></td><td><b>3.83</b></td><td>123</td><td>+12.8%</td><td>+114.5%</td><td>+26.5%</td></tr>
 </tbody></table></div>
 <div class="mob-only"><div class="mrev"><div class="m1"><b>V2.1（hold2）</b><span>+104.1% / −18.4% / 1.57</span></div><div class="m2">170 笔 · 2024 −3.7% / 2025 +55.7% / 2026 +36.1%</div></div>
 <div class="mrev"><div class="m1"><b>V3.0（hold3）</b><span>+172.6% / −14.8% / 2.90</span></div><div class="m2">138 笔 · 2024 +15.1% / 2025 +84.8% / 2026 +28.1%</div></div>
-<div class="mrev"><div class="m1"><b>V3.1（D1强→D4）</b><span class="pos">+192.5%</span></div><div class="m2">−12.4% / 3.77 / 123 笔 · 2024 +9.7% / 2025 +107.2% / 2026 +28.7%</div></div></div>
-<div class="chips" style="margin-top:8px"><span class="chip">胜率 <b>50.4%</b></span><span class="chip">均笔 <b>+2.86%</b></span><span class="chip">PF <b>2.32</b></span><span class="chip">Top3占净利 <b>62.6%</b></span><span class="chip">去Top3 <b>+72.0万</b></span><span class="chip">成本0.3% → <b>+159.8%</b></span></div>
-<div class="note" style="margin-top:7px"><p>bootstrap（10日块×2000）：中位 +184.8%、p5 +30.1%；MDD 中位 −17.8%、p5 −30.3%、<b>P(MDD≤−20)=36.5%</b>。</p></div></section>
+<div class="mrev"><div class="m1"><b>V3.1（D1强→D4）</b><span>+192.5%</span></div><div class="m2">−12.4% / 3.77 / 123 笔 · 2024 +9.7% / 2025 +107.2% / 2026 +28.7%</div></div>
+<div class="mrev"><div class="m1"><b>V3.2（+ D1强加仓5%）</b><span class="pos">+206.1%</span></div><div class="m2">−12.8% / 3.83 / 123 笔 · 2024 +12.8% / 2025 +114.5% / 2026 +26.5%</div></div></div>
+<div class="chips" style="margin-top:8px"><span class="chip">胜率 <b>50.4%</b></span><span class="chip">均笔 <b>+2.50%</b></span><span class="chip">PF <b>2.25</b></span><span class="chip">Top3占净利 <b>62.4%</b></span><span class="chip">去Top3 <b>+45.6% / 1.12</b></span><span class="chip">成本0.3% → <b>+170.0%</b></span></div>
+<div class="note" style="margin-top:7px"><p>bootstrap（10日块×2000）：中位 +201.8%、p5 +31.3%；MDD 中位 −19.1%、p5 −31.9%、<b>P(MDD≤−20)=43.9%</b>。红队审计：复算逐笔一致（+206.10%/−12.77%/3.829/123）、无未来函数/无账户 bug；低点口径 MDD −15.23%、盘中峰 −18.58%；加仓直接利润仅 5.56 万（2.7%）、paired bootstrap V3.2−V3.1 p5 −3.1pp（不显著）。</p></div></section>
 
 <section class="block"><div class="blockhead"><h2>沿革 · 为什么是这些参数</h2></div>
 <div class="note" style="font-size:13.5px;line-height:1.9">
 <p><b>V2.1</b>（已审计、冻结候选）：hold2 无条件 D2 收盘卖；2025–26 +119.45% / −6.14% / 8.70 / 97 笔；2024 扩展段 −3.70%。</p>
 <p><b>V3.0</b>：hold2 → hold3（D3 收盘卖）→ 3 年 +172.55% / −14.80% / 2.90 / 138 笔。</p>
-<p><b>V3.1</b>（当前）：加「D1 收盘强弱 → 持有期 4/3 分档」→ 3 年 +192.46% / −12.36% / 3.765 / 123 笔。</p>
+<p><b>V3.1</b>：加「D1 收盘强弱 → 持有期 4/3 分档」→ 3 年 +192.46% / −12.36% / 3.765 / 123 笔。</p>
+<p><b>V3.2</b>（当前候选）：在 V3.1 上加「<b>D1 强 → D2 开盘按 5% 权益加仓</b>」（D2 开盘涨停不加）→ 3 年 +206.10% / −12.77% / 3.829 / 123 笔。</p>
 <p>依据：D1 收盘 &lt; 入场价的 118 个信号，D3 均 −3.0%；D1 收盘 ≥ 入场价的 115 个，D3 均 +5.08%、<b>D4 均 +6.03%</b> —— 三年都是「多拿一天更好」。</p>
 </div></section>
 
 <section class="block"><div class="blockhead"><h2>状态与风险（必读）</h2></div>
 <div class="note" style="font-size:13.5px;line-height:1.85">
-<p>· <b>V3.1 是候选，未过验收</b>：数据窥探（先看到 D1 强弱效应才试）、邻域不平滑（up5 掉到 84–131%）、Top3 62.6%、bootstrap P(MDD≤−20)=36.5%、无 OOS。</p>
+<p>· <b>V3.2 是候选，未过验收</b>（红队审计「有条件通过」）：数据窥探、无 OOS、Top3 62.4%（去 Top3 +45.6%/Calmar 1.12）、加仓增量不显著（p5 −3.1pp）、低点口径 MDD −15.23%、无 ST 过滤（4 笔 +10.97 万 = 净利 5.3%）、幸存者偏差。</p>
+<p>· 规则文本必须写明「<b>剔除北交所</b>」：含 BJ 会变 236 信号 → +133.7%/−13.30%/2.65；本页 233 信号是剔除后的。</p>
 <p>· <b>2026-12-25：无信号 → 空仓</b>（12-24 初排前十没有一只 t2==0）。</p>
 <p>· 历史回测研究，不构成投资建议。</p>
 </div></section>
 
-<footer><p>数据：4.8 日更（前十及去留 / 风险标签 / 量价分）+ ext_full_hist 3 年回测矩阵。</p><p>生成：src/build_v31_strategy_page.py；文本版 docs/V3.1_策略说明书.md。</p></footer>
+<footer><p>数据：4.8 日更（前十及去留 / 风险标签 / 量价分）+ ext_full_hist 3 年回测矩阵。</p><p>生成：src/build_v31_strategy_page_v32.py；文本版 docs/V3.1_策略说明书.md（V3.2 增量见 reports/R17_addstrong、R18_addtier、R23_v32_audit）。</p></footer>
 </main></body></html>
