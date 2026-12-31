@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游隼 5.22 三模块 · 缩量+红利+龙头 · 纸面组合</title><style>*{box-sizing:border-box}body{margin:0;padding:14px 10px 34px;background:#eef3f4;font:15px/1.55 -apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#152e3c;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}main{max-width:900px;margin:auto;width:100%}
+header{background:linear-gradient(135deg,#0e2d3a,#124a53);color:#fff;border-radius:16px;padding:17px 18px;margin-bottom:11px}header .top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:#b9e4df}header h1{margin:6px 0 3px;font-size:23px}header p{margin:3px 0;color:#cfe0e3;font-size:13px}header b{color:#fff}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;white-space:nowrap}.b-ok{background:#1d6b57;color:#e8fff7}.b-wait{background:#8a5a1b;color:#fff5e4}
+section.block,div.card{background:#fff;border:1px solid #d9e4e6;border-radius:14px;padding:14px 15px;margin-bottom:11px}
+.blockhead{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 8px;flex-wrap:wrap}.blockhead h2{font-size:17px;margin:0}.blockhead small{color:#5f7683;font-size:12px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.kpis div{background:#f5f9f9;border-radius:10px;padding:8px 9px}.kpis small{display:block;color:#5d7482;font-size:11.5px}.kpis b{font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:#f0f6f6;border:1px solid #d9e6e6;border-radius:999px;padding:3px 10px;font-size:12.5px;color:#234452}.chip b{font-weight:700}
+.pos{color:#b23a2f}.neg{color:#0a7a5e}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:5px}th{text-align:left;color:#5a7281;font-weight:600;font-size:12px;padding:5px 4px;border-bottom:1px solid #d9e6e8;white-space:nowrap}td{padding:6px 4px;border-bottom:1px solid #e7eeee;vertical-align:top}tr:last-child td{border-bottom:none}td small,small{color:#6d828f;font-size:11.5px}
+.hold h3{margin:0;font-size:18px}.hold .row1{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}.hold .px{font-size:18px;font-weight:700}
+.hgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:7px 0}.hgrid div{background:#f6f9fa;border-radius:8px;padding:5px 7px}.hgrid small{display:block;color:#5d7482;font-size:11px}.hgrid b{font-size:15px}
+.note{font-size:12.8px;color:#536a77}.note p{margin:5px 0}.note li{margin:4px 0}.warn{background:#fff4e9;border-radius:9px;padding:8px 10px;margin:8px 0 0;font-size:13px;color:#80461b}.thr{background:#f1f8f6;border-radius:9px;padding:8px 10px;margin:8px 0 0;font-size:13px;color:#20483f}
+details{margin-top:7px}summary{cursor:pointer;color:#0a5c56;font-weight:700;font-size:13px}
+footer{font-size:12px;color:#4a6270;padding:2px 5px 0;line-height:1.7}
+.watchbar{display:block;background:#fff7e8;border:1px solid #f1d7a8;border-radius:14px;padding:11px 15px;margin-bottom:11px;text-decoration:none;color:#5c410f}
+.watchbar .wlabel{font-size:12px;color:#9a6a1a;letter-spacing:.4px;font-weight:700}
+.watchbar .wname{font-size:20px;font-weight:800;color:#5a3c08;margin:3px 0}
+.watchbar .wname span{font-size:13px;font-weight:600;color:#8a6a2a;margin-left:4px}
+.watchbar .wtag{display:inline-block;background:#fbe6bd;border-radius:999px;padding:2px 8px;font-size:11.5px;font-weight:700;color:#7b4c05;margin-left:6px;vertical-align:middle}
+.watchbar .wmeta{font-size:12.5px;line-height:1.6;color:#6f5a2d}
+html{scroll-behavior:smooth}
+.desk-only{display:block}.mob-only{display:none}
+.mrev{border:1px solid #e2ebec;border-radius:10px;padding:8px 10px;margin-top:7px;background:#fbfdfd}
+.mrev .m1{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}.mrev .m1 b{font-size:15px}.mrev .m2{font-size:12.5px;color:#5b7280;line-height:1.6;margin-top:2px}
+.mtrade{border-bottom:1px solid #e7eeee;padding:8px 1px}.mtrade:last-child{border-bottom:none}
+.mtrade .t1{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}.mtrade .t1 b{font-size:15px}.mtrade .t2{font-size:12px;color:#5b7280;margin-top:2px;line-height:1.5}
+details.notes>summary{font-size:17px;color:#123b4d;font-weight:700;padding:2px 0;cursor:pointer}details.notes>summary small{font-weight:400;color:#5f7683;font-size:12px;margin-left:6px}
+@media(max-width:640px){header h1{font-size:21px}.kpis{grid-template-columns:repeat(2,1fr)}.hgrid{grid-template-columns:repeat(2,1fr)}body{padding:10px 8px 28px}.block,div.card{padding:12px}}
+@media print{body{background:#fff}header{print-color-adjust:exact}.block,div.card{break-inside:avoid}}
+@media(max-width:640px){body{padding:calc(10px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) calc(26px + env(safe-area-inset-bottom)) calc(8px + env(safe-area-inset-left))}.desk-only{display:none!important}.mob-only{display:block!important}.block,div.card{padding:12px 12px}.kpis{gap:6px}.kpis b{font-size:16px}.chip{font-size:12px;padding:3px 9px}th,td{font-size:12px}}
+</style></head><body><main>
+<header><div class="top"><span>游隼 5.22 三模块 · 纸面组合　/　缩量 · 红利 · 单席龙头　/　数据 2026-12-31 收盘</span><span class="badge b-wait">纸面模拟 · 非实盘</span></div>
+<h1>三模块组合：缩量 + 红利 + 单席龙头</h1>
+<p>同一账户 · 最多两席 · 每天最多新开一笔 · 缩量上限 50% · 红利上限 30% · 龙头上限 15%</p>
+<p style="margin-top:6px"><a href="https://ericsunyi.github.io/falcon522-track/" style="color:#ffe2a8;font-size:13px;font-weight:700;text-decoration:none">← 回 5.22 主页</a>　·　<a href="https://ericsunyi.github.io/falcon522-track/overview/" style="color:#ffe2a8;font-size:13px;font-weight:700;text-decoration:none">总览</a>　·　<a href="https://ericsunyi.github.io/falcon522-track/m20/" style="color:#ffe2a8;font-size:13px;font-weight:700;text-decoration:none">动量观察</a></p>
+</header>
+
+<div class="kpis" style="margin-bottom:11px">
+<div><small>总资产</small><b>1,753,112.88</b></div>
+<div><small>现金</small><b>1,612,080.88</b></div>
+<div><small>总仓位</small><b>8.04%</b></div>
+<div><small>年内收益 / 回撤</small><b>+59.00% / 3.95%</b></div>
+</div>
+
+<section class="block" id="plan"><div class="blockhead"><h2>① 下一交易日（01-01）计划</h2><small>收盘生成，盘前有效</small></div>
+<div class="note" style="font-size:14px;line-height:1.9">
+<p><b>拟买：</b><b>缩量 · 新华传媒 600825.SH · 25,400 股 · 含费预算上限 227,318.64 元</b>（缩量确认）</p>
+<p><b>拟卖：</b><b>无</b></p>
+<p><b>缩量已确认：</b><b>新华传媒 600825.SH</b>（已确认 · 12-30 初筛第2名）　<b>仅待确认：</b>无 → 下一交易日收盘确认（复权收盘 &gt; 前收、且收在当日振幅上半区）。</p>
+<p><b>龙头候选：</b>无</p>
+<p><b>红利窗口：</b>剩余 0 个信号日；<b>双重退潮：</b>未触发；一日上涨占比 85.31%、五日上涨占比 28.65%；近十日净值保护：关。</p>
+</div></section>
+
+<section class="block"><div class="blockhead"><h2>② 收盘持仓 · 2026-12-31</h2><small>纸面</small></div>
+<div style="overflow-x:auto"><table><thead><tr><th>模块</th><th>标的</th><th>买入日</th><th>持有</th><th>股数</th><th>含费成本</th><th>估值</th><th>仓位</th></tr></thead>
+<tbody><tr><td><b>缩量</b></td><td><b>四川长虹</b><br><span style='color:#5a7281;font-size:11.5px'>600839.SH</span></td><td>12-30</td><td><b>D2</b></td><td>24,400</td><td>13.92万</td><td>14.10万</td><td>8.04%</td></tr></tbody></table></div>
+<div class="note" style="margin-top:6px"><p>买入当天记 D1；D1–D4 收盘较开仓价跌 5% → 下一可卖开盘止损；否则 D5 收盘到期；另有弱市提前退（D2–D4 连续两日宽度&lt;50% 且收盘低于前两日）。</p></div>
+</section>
+
+<section class="block"><div class="blockhead"><h2>③ 连续账户表现</h2><small>同一净值路径</small></div>
+<table><thead><tr><th>区间</th><th>起止</th><th>交易日</th><th>收益</th><th>最大回撤</th></tr></thead><tbody><tr><td><b>今年</b></td><td>2026-01-05 ~ 2026-12-31</td><td>242</td><td class='pos'><b>+59.00%</b></td><td>3.95%</td></tr><tr><td><b>近60个交易日</b></td><td>2026-10-09 ~ 2026-12-31</td><td>60</td><td class='pos'><b>+23.79%</b></td><td>1.75%</td></tr><tr><td><b>本月</b></td><td>2026-12-01 ~ 2026-12-31</td><td>23</td><td class='pos'><b>+9.13%</b></td><td>1.56%</td></tr></tbody></table>
+<div class="note" style="margin-top:6px"><p>收益以区间前一交易日收盘净资产为起点；回撤为收盘口径（盘中回撤可能更大）。</p></div>
+</section>
+
+<section class="block"><div class="blockhead"><h2>④ 最近五次开仓尝试</h2></div>
+<table><thead><tr><th>日期(成交)</th><th>模块</th><th>标的</th><th>拟买数量</th><th>结果</th></tr></thead><tbody><tr><td>12-30</td><td>缩量</td><td>四川长虹 600839.SH</td><td>24,400</td><td class='pos'>成交</td></tr><tr><td>12-25</td><td>龙头</td><td>恒宝股份 002104.SZ</td><td>19,700</td><td class='neg'>开盘近涨停</td></tr><tr><td>12-24</td><td>缩量</td><td>西陇科学 002584.SZ</td><td>43,500</td><td class='pos'>成交</td></tr><tr><td>12-23</td><td>龙头</td><td>恒锋工具 300488.SZ</td><td>5,800</td><td class='pos'>成交</td></tr><tr><td>12-22</td><td>红利</td><td>红利低波 ETF 512890.SH</td><td>394,100</td><td class='pos'>成交</td></tr></tbody></table>
+</section>
+
+<section class="block"><div class="blockhead"><h2>⑤ 三个模块怎么分工</h2></div>
+<div class="note" style="font-size:13.5px;line-height:1.9">
+<p><b>缩量（≤50%）</b>：S 日收盘「超跌缩量」初筛前二（20日≤−8%、5日&lt;0、20日位置≤30%、均量比&lt;1）→ S+1 收盘确认（收盘&gt;S日收盘 且 收在振幅上半区，取第一只通过者）→ S+2 开盘买；D1–D4 收盘 −5% 止损，否则 D5 收盘退；含弱市提前退。</p>
+<p><b>红利（≤30%）</b>：创业板 ETF 近 10 日跌 + 红利低波 ETF 近 10 日强于创业板 + 红利近 3 日回调 → 窗口内可持有 512890；窗口结束/缩量占用/合格交接 → 次开卖出。</p>
+<p><b>龙头（≤15%，单席）</b>：强势板块 + 个股突破（5日涨幅前 5%、收盘创 20 日新高）+ 关联度≥0.35 指数≥2 条 → 综合分第一；另有「提前」与「交接」；D2 收盘退（提前单 D1 再成主突破首选则延至 D3）；D1 双重退潮 → D2 开盘优先退。无自动买回/加仓。</p>
+</div></section>
+
+<section class="block"><div class="blockhead"><h2>⑥ 离线验收摘要（固定 12-28 种子）</h2></div>
+<table><tbody>
+<tr><td>历史区间</td><td>2026-01-05 ~ 2026-12-28 · 239 个交易日</td></tr>
+<tr><td>年初 → 期末</td><td>1,102,595.85 → 1,741,676.02（现金 1,370,621.02）</td></tr>
+<tr><td>年内收益 / 最大回撤</td><td><b>+57.96% / 3.95%</b>（近60日 +25.21%/1.75%；12月 +8.42%/1.56%）</td></tr>
+<tr><td>缩量筛选</td><td>去重后 285 条初筛 · 80 次确认</td></tr>
+<tr><td>年内新开仓</td><td>缩量 42 · 红利 12 · 龙头 35 · 另 1 笔跨年持仓</td></tr>
+</tbody></table>
+</section>
+
+<footer>数据：同花顺扶摇日线（截至 2026-12-31 收盘）· 纸面模拟，未接券商、未下实盘单 · 历史回测不代表未来收益，不构成投资建议 · 生成 2026-12-31 16:23</footer>
+</main></body></html>
